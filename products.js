@@ -32,6 +32,7 @@ const PRODUCTS = [
   {
     name: 'Pack 2S1P · 8,4 V · 3,2 Ah',
     group: 'packs',
+    img: 'img/1795834540034_image.png',
     desc: 'Dos celdas en serie. Carga por USB-C y descarga por conector jack.',
     specs: ['2S1P', '8,4 V a plena carga', '3,2 Ah', 'Carga USB-C'],
     stock: '2 disponibles', price: ''
