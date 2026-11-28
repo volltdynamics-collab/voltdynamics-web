@@ -24,6 +24,7 @@ const PRODUCTS = [
   {
     name: 'Pack 14S3P · 9,6 Ah con BMS',
     group: 'packs', featured: true,
+    img: 'img/1795834017405_image.png',
     desc: 'Pack de alta tensión con BMS de 20 A, fusible de 15 A, jack hembra para carga y XT60 hembra para descarga. Se entrega con su cargador.',
     specs: ['14S3P', '9,6 Ah', 'BMS 20 A', 'Fusible 15 A', 'Carga hasta 58,8 V'],
     stock: '1 disponible', price: ''
