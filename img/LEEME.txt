@@ -1,0 +1,1 @@
+Carpeta de fotos de productos de VoltDynamics. Sube aqui las imagenes (.jpg) y enlazalas en products.js con el campo img.
